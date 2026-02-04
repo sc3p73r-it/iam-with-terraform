@@ -6,9 +6,9 @@ This repository contains Terraform code to manage AWS Identity and Access Manage
 
 Before you begin, ensure you have the following installed and configured:
 
-*   **Terraform**: [Download and install Terraform](https://www.terraform.io/downloads.html).
+*   **Terraform**: [Download and install Terraform](https://developer.hashicorp.com/terraform/install).
 *   **AWS Account**: An active AWS account.
-*   **AWS CLI**: [Install and configure the AWS CLI](https://docs.aws.amazon.com/cli/latest/userguide/cli-chap-configure.html) with your credentials. The IAM user/role you use to run Terraform needs permissions to manage IAM resources.
+*   **AWS CLI**: [Install and configure the AWS CLI](https://docs.aws.amazon.com/cli/) with your credentials. The IAM user/role you use to run Terraform needs permissions to manage IAM resources.
 
 ## File Structure
 
