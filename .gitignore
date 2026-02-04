@@ -1,0 +1,12 @@
+policy/*
+terraform.tfstate
+terraform.tfstate.*
+*.terraform.*
+.terraform/
+*.tfvars
+crash.log
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terragrunt-cache/ 
